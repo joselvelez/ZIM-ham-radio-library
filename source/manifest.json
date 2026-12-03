@@ -1486,10 +1486,10 @@
       "size": 1970444,
       "category": "reference",
       "location": "basic",
-      "title": "PPdfdfdf",
+      "title": "Learn Electronics - 21 Electronics Projects",
       "status": "ingested",
       "canonical": true,
-      "title_source": "resolved"
+      "title_source": "manual"
     },
     "nav-comms_book_Designing_Analog_Chips_Hans_Camenzind-35b1ae77": {
       "id": "nav-comms_book_Designing_Analog_Chips_Hans_Camenzind-35b1ae77",
@@ -1499,10 +1499,10 @@
       "size": 2423099,
       "category": "reference",
       "location": "basic",
-      "title": "Analog World",
+      "title": "Designing Analog Chips - Hans Camenzind",
       "status": "ingested",
       "canonical": true,
-      "title_source": "resolved"
+      "title_source": "manual"
     },
     "nav-comms_book_Learn_about_Electronics_Formula_Finder-8fcb7749": {
       "id": "nav-comms_book_Learn_about_Electronics_Formula_Finder-8fcb7749",
@@ -1512,10 +1512,10 @@
       "size": 183147,
       "category": "reference",
       "location": "basic",
-      "title": "Formula Finder",
+      "title": "Learn about Electronics - Formula Finder",
       "status": "ingested",
       "canonical": true,
-      "title_source": "resolved"
+      "title_source": "manual"
     },
     "nav-comms_book_Learn_about_Electronics_Testing_Transistors-1fcfd56e": {
       "id": "nav-comms_book_Learn_about_Electronics_Testing_Transistors-1fcfd56e",
@@ -1525,10 +1525,10 @@
       "size": 824815,
       "category": "reference",
       "location": "basic",
-      "title": "{you find any two pins read O\u00b0 between them (result 10)the transistorisfaulty",
+      "title": "Learn about Electronics - Testing Transistors",
       "status": "ingested",
       "canonical": true,
-      "title_source": "resolved"
+      "title_source": "manual"
     },
     "nav-comms_book_Learn_about_Electronics_Transistors_as_Amplifiers-19a072f6": {
       "id": "nav-comms_book_Learn_about_Electronics_Transistors_as_Amplifiers-19a072f6",
@@ -1538,10 +1538,10 @@
       "size": 29166,
       "category": "reference",
       "location": "basic",
-      "title": "Learnabout-Transistors",
+      "title": "Learn about Electronics - Transistors as Amplifiers",
       "status": "ingested",
       "canonical": true,
-      "title_source": "resolved"
+      "title_source": "manual"
     },
     "nav-comms_book_Lessons_in_Electric_Circuits_Tony_R_Kuphaldt_Vol_1-b49dc603": {
       "id": "nav-comms_book_Lessons_in_Electric_Circuits_Tony_R_Kuphaldt_Vol_1-b49dc603",
@@ -1551,10 +1551,10 @@
       "size": 4504703,
       "category": "reference",
       "location": "basic",
-      "title": "Fifth Edition, last update November 06, 2021 (nav-comms_book_Lessons_in_Electric_Circuits_Tony_R_Kuphaldt_Vol_1)",
+      "title": "Lessons in Electronic Circuits Vol I",
       "status": "ingested",
       "canonical": true,
-      "title_source": "resolved"
+      "title_source": "manual"
     },
     "nav-comms_book_Lessons_in_Electric_Circuits_Tony_R_Kuphaldt_Vol_2-8db75ca8": {
       "id": "nav-comms_book_Lessons_in_Electric_Circuits_Tony_R_Kuphaldt_Vol_2-8db75ca8",
@@ -1564,10 +1564,10 @@
       "size": 4554561,
       "category": "reference",
       "location": "basic",
-      "title": "Sixth Edition, last update November 06, 2021",
+      "title": "Lessons in Electronic Circuits Vol II",
       "status": "ingested",
       "canonical": true,
-      "title_source": "resolved"
+      "title_source": "manual"
     },
     "nav-comms_book_Lessons_in_Electric_Circuits_Tony_R_Kuphaldt_Vol_3-6734b64b": {
       "id": "nav-comms_book_Lessons_in_Electric_Circuits_Tony_R_Kuphaldt_Vol_3-6734b64b",
@@ -1577,10 +1577,10 @@
       "size": 4189478,
       "category": "reference",
       "location": "basic",
-      "title": "Fifth Edition, last update November 06, 2021 (nav-comms_book_Lessons_in_Electric_Circuits_Tony_R_Kuphaldt_Vol_3)",
+      "title": "Lessons in Electronic Circuits Vol III",
       "status": "ingested",
       "canonical": true,
-      "title_source": "resolved"
+      "title_source": "manual"
     },
     "nav-comms_book_Lessons_in_Electric_Circuits_Tony_R_Kuphaldt_Vol_4-4a75a1f8": {
       "id": "nav-comms_book_Lessons_in_Electric_Circuits_Tony_R_Kuphaldt_Vol_4-4a75a1f8",
@@ -1590,10 +1590,10 @@
       "size": 3664633,
       "category": "reference",
       "location": "basic",
-      "title": "Fourth Edition, last update November 06, 2021 (nav-comms_book_Lessons_in_Electric_Circuits_Tony_R_Kuphaldt_Vol_4)",
+      "title": "Lessons in Electronic Circuits Vol IV",
       "status": "ingested",
       "canonical": true,
-      "title_source": "resolved"
+      "title_source": "manual"
     },
     "nav-comms_book_Lessons_in_Electric_Circuits_Tony_R_Kuphaldt_Vol_5-60e749c4": {
       "id": "nav-comms_book_Lessons_in_Electric_Circuits_Tony_R_Kuphaldt_Vol_5-60e749c4",
@@ -1603,10 +1603,10 @@
       "size": 1056675,
       "category": "reference",
       "location": "basic",
-      "title": "Fourth Edition, last update November 06, 2021 (nav-comms_book_Lessons_in_Electric_Circuits_Tony_R_Kuphaldt_Vol_5)",
+      "title": "Lessons in Electronic Circuits Vol V",
       "status": "ingested",
       "canonical": true,
-      "title_source": "resolved"
+      "title_source": "manual"
     },
     "nav-comms_book_Lessons_in_Electric_Circuits_Tony_R_Kuphaldt_Vol_6-c1ff11dd": {
       "id": "nav-comms_book_Lessons_in_Electric_Circuits_Tony_R_Kuphaldt_Vol_6-c1ff11dd",
@@ -1616,10 +1616,10 @@
       "size": 4024856,
       "category": "reference",
       "location": "basic",
-      "title": "First Edition, last update November 06, 2021",
+      "title": "Lessons in Electronic Circuits Vol VI",
       "status": "ingested",
       "canonical": true,
-      "title_source": "resolved"
+      "title_source": "manual"
     }
   },
   "version": 1
